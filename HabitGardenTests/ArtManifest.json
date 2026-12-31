@@ -1,0 +1,522 @@
+{
+  "hero_garden": {
+    "mode": "photo",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "hero_garden"
+    ]
+  },
+  "navigation": {
+    "mode": "cut",
+    "cols": 2,
+    "rows": 2,
+    "names": [
+      "nav_today",
+      "nav_garden",
+      "nav_stats",
+      "nav_settings"
+    ]
+  },
+  "check_controls": {
+    "mode": "cut",
+    "cols": 2,
+    "rows": 2,
+    "names": [
+      "action_done",
+      "action_add",
+      "action_drop",
+      "action_run"
+    ]
+  },
+  "season_windows": {
+    "mode": "photo",
+    "cols": 2,
+    "rows": 2,
+    "names": [
+      "sill_spring",
+      "sill_summer",
+      "sill_autumn",
+      "sill_winter"
+    ]
+  },
+  "natural_surfaces": {
+    "mode": "photo",
+    "cols": 1,
+    "rows": 2,
+    "names": [
+      "paper_ivory",
+      "sill_wood"
+    ]
+  },
+  "objects_daily": {
+    "mode": "cut",
+    "cols": 4,
+    "rows": 3,
+    "names": [
+      "badge_book",
+      "badge_water",
+      "badge_runner",
+      "badge_egg",
+      "badge_apple",
+      "badge_greens",
+      "badge_moon",
+      "badge_eyes",
+      "badge_tooth",
+      "badge_sun",
+      "badge_drink",
+      "badge_clouds"
+    ]
+  },
+  "objects_study": {
+    "mode": "cut",
+    "cols": 4,
+    "rows": 3,
+    "names": [
+      "badge_notes",
+      "badge_listen",
+      "badge_pen",
+      "badge_notebook",
+      "badge_keys",
+      "badge_laptop",
+      "badge_pencil",
+      "badge_talk",
+      "badge_cap",
+      "badge_bed",
+      "badge_pan",
+      "badge_receipt"
+    ]
+  },
+  "objects_movement": {
+    "mode": "cut",
+    "cols": 4,
+    "rows": 3,
+    "names": [
+      "badge_broom",
+      "badge_dog",
+      "badge_phone",
+      "badge_calendar",
+      "badge_bear",
+      "badge_sponge",
+      "badge_walk",
+      "badge_stretch",
+      "badge_bike",
+      "badge_yoga",
+      "badge_swim",
+      "badge_weight"
+    ]
+  },
+  "objects_mind": {
+    "mode": "cut",
+    "cols": 4,
+    "rows": 3,
+    "names": [
+      "badge_shoe",
+      "badge_ball",
+      "badge_ladder",
+      "badge_lotus",
+      "badge_diary",
+      "badge_star",
+      "badge_music",
+      "badge_camera",
+      "badge_tulip",
+      "badge_mobile",
+      "badge_coffee",
+      "badge_heart"
+    ]
+  },
+  "sunflower_icon": {
+    "mode": "icon",
+    "cols": 1,
+    "rows": 1,
+    "names": []
+  },
+  "shelf_greenhouse": {
+    "folder": "pots",
+    "mode": "shelf",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "shelf_greenhouse"
+    ]
+  },
+  "pot_porcelain": {
+    "folder": "pots",
+    "mode": "pot",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "pot_porcelain"
+    ]
+  },
+  "pot_blue": {
+    "folder": "pots",
+    "mode": "pot",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "pot_blue"
+    ]
+  },
+  "pot_rattan": {
+    "folder": "pots",
+    "mode": "pot",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "pot_rattan"
+    ]
+  },
+  "pot_violet": {
+    "folder": "pots",
+    "mode": "pot",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "pot_violet"
+    ]
+  },
+  "pot_enamel": {
+    "folder": "pots",
+    "mode": "pot",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "pot_enamel"
+    ]
+  },
+  "pot_crystal": {
+    "folder": "pots",
+    "mode": "pot",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "pot_crystal"
+    ]
+  },
+  "pot_wood": {
+    "folder": "pots",
+    "mode": "pot",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "pot_wood"
+    ]
+  },
+  "pot_cat": {
+    "folder": "pots",
+    "mode": "pot",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "pot_cat"
+    ]
+  },
+  "pot_celadon": {
+    "folder": "pots",
+    "mode": "pot",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "pot_celadon"
+    ]
+  },
+  "sunflower_stages": {
+    "folder": "plants_a",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_sunflower_0",
+      "plant_sunflower_1",
+      "plant_sunflower_2",
+      "plant_sunflower_3"
+    ],
+    "swap": {
+      "plant_sunflower_3": "bloom/sunflower_bloom"
+    }
+  },
+  "sunflower_max": {
+    "folder": "plants_a",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_sunflower_4"
+    ]
+  },
+  "tulip_stages": {
+    "folder": "plants_a",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_tulip_0",
+      "plant_tulip_1",
+      "plant_tulip_2",
+      "plant_tulip_3"
+    ],
+    "swap": {
+      "plant_tulip_3": "bloom/tulip_bloom"
+    }
+  },
+  "tulip_max": {
+    "folder": "plants_a",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_tulip_4"
+    ]
+  },
+  "daisy_stages": {
+    "folder": "plants_a",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_daisy_0",
+      "plant_daisy_1",
+      "plant_daisy_2",
+      "plant_daisy_3"
+    ],
+    "swap": {
+      "plant_daisy_3": "bloom/daisy_bloom"
+    }
+  },
+  "daisy_max": {
+    "folder": "plants_a",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_daisy_4"
+    ]
+  },
+  "rose_stages": {
+    "folder": "plants_a",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_rose_0",
+      "plant_rose_1",
+      "plant_rose_2",
+      "plant_rose_3"
+    ],
+    "swap": {
+      "plant_rose_3": "bloom/rose_bloom"
+    }
+  },
+  "rose_max": {
+    "folder": "plants_a",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_rose_4"
+    ]
+  },
+  "lavender_stages": {
+    "folder": "plants_a",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_lavender_0",
+      "plant_lavender_1",
+      "plant_lavender_2",
+      "plant_lavender_3"
+    ],
+    "swap": {
+      "plant_lavender_3": "bloom/lavender_bloom"
+    }
+  },
+  "lavender_max": {
+    "folder": "plants_a",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_lavender_4"
+    ]
+  },
+  "hydrangea_stages": {
+    "folder": "plants_a",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_hydrangea_0",
+      "plant_hydrangea_1",
+      "plant_hydrangea_2",
+      "plant_hydrangea_3"
+    ],
+    "swap": {
+      "plant_hydrangea_3": "bloom/hydrangea_bloom"
+    }
+  },
+  "hydrangea_max": {
+    "folder": "plants_a",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_hydrangea_4"
+    ]
+  },
+  "cactus_stages": {
+    "folder": "plants_b",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_cactus_0",
+      "plant_cactus_1",
+      "plant_cactus_2",
+      "plant_cactus_3"
+    ],
+    "swap": {
+      "plant_cactus_3": "bloom/cactus_bloom"
+    }
+  },
+  "cactus_max": {
+    "folder": "plants_b",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_cactus_4"
+    ]
+  },
+  "cherry_stages": {
+    "folder": "plants_b",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_cherry_0",
+      "plant_cherry_1",
+      "plant_cherry_2",
+      "plant_cherry_3"
+    ],
+    "swap": {
+      "plant_cherry_3": "bloom/cherry_bloom"
+    }
+  },
+  "cherry_max": {
+    "folder": "plants_b",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_cherry_4"
+    ]
+  },
+  "poppy_stages": {
+    "folder": "plants_b",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_poppy_0",
+      "plant_poppy_1",
+      "plant_poppy_2",
+      "plant_poppy_3"
+    ],
+    "swap": {
+      "plant_poppy_3": "bloom/poppy_bloom"
+    }
+  },
+  "poppy_max": {
+    "folder": "plants_b",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_poppy_4"
+    ]
+  },
+  "lotus_stages": {
+    "folder": "plants_b",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_lotus_0",
+      "plant_lotus_1",
+      "plant_lotus_2",
+      "plant_lotus_3"
+    ],
+    "swap": {
+      "plant_lotus_3": "bloom/lotus_bloom"
+    }
+  },
+  "lotus_max": {
+    "folder": "plants_b",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_lotus_4"
+    ]
+  },
+  "lily_stages": {
+    "folder": "plants_b",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_lily_0",
+      "plant_lily_1",
+      "plant_lily_2",
+      "plant_lily_3"
+    ],
+    "swap": {
+      "plant_lily_3": "bloom/lily_bloom"
+    }
+  },
+  "lily_max": {
+    "folder": "plants_b",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_lily_4"
+    ]
+  },
+  "cosmos_stages": {
+    "folder": "plants_b",
+    "mode": "stages",
+    "cols": 4,
+    "rows": 1,
+    "names": [
+      "plant_cosmos_0",
+      "plant_cosmos_1",
+      "plant_cosmos_2",
+      "plant_cosmos_3"
+    ],
+    "swap": {
+      "plant_cosmos_3": "bloom/cosmos_bloom"
+    }
+  },
+  "cosmos_max": {
+    "folder": "plants_b",
+    "mode": "max",
+    "cols": 1,
+    "rows": 1,
+    "names": [
+      "plant_cosmos_4"
+    ]
+  },
+  "reward": {
+    "folder": "花园页R3",
+    "mode": "reward",
+    "cols": 2,
+    "rows": 1,
+    "names": [
+      "reward_flowers",
+      "flower_token"
+    ]
+  }
+}
